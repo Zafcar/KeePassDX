@@ -38,7 +38,7 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+                        isMinifyEnabled = false
         }
     }
 
@@ -60,14 +60,7 @@ android {
             buildConfigField("boolean", "CLOSED_STORE", "false")
             buildConfigField(
                 "String[]", "STYLES_DISABLED",
-                "{\"KeepassDXStyle_Red\"," +
-                    "\"KeepassDXStyle_Red_Night\"," +
-                    "\"KeepassDXStyle_Reply\"," +
-                    "\"KeepassDXStyle_Reply_Night\"," +
-                    "\"KeepassDXStyle_Purple\"," +
-                    "\"KeepassDXStyle_Purple_Dark\"," +
-                    "\"KeepassDXStyle_Dynamic_Light\"," +
-                    "\"KeepassDXStyle_Dynamic_Night\"}"
+                "{}"
             )
             buildConfigField("String[]", "ICON_PACKS_DISABLED", "{}")
         }
